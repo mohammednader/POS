@@ -1,0 +1,100 @@
+{
+  "brand": "TrendyShop",
+  "search": "Search anything you want...",
+  "nav": {
+    "login": "Login",
+    "register": "Register",
+    "account": "My Account",
+    "favorites": "Favorites",
+    "orders": "My Orders",
+    "cart": "Cart",
+    "logout": "Logout"
+  },
+  "categories": {
+    "all": "All Categories",
+    "beverages": "Beverages",
+    "bakery": "Bakery",
+    "snacks": "Snacks",
+    "dairy": "Dairy",
+    "groceries": "Groceries",
+    "fresh": "Fresh Food",
+    "electronics": "Electronics",
+    "fashion": "Fashion",
+    "home": "Home & Living",
+    "sports": "Sports & Outdoor"
+  },
+  "home": {
+    "freeShipping": "Free shipping over 150",
+    "sameDay": "Same-day delivery",
+    "easyReturns": "Easy returns",
+    "secure": "Secure payments",
+    "topPicks": "Today's top picks",
+    "trending": "Trending now",
+    "flashSale": "Flash sale",
+    "viewAll": "View all",
+    "ending": "Ending soon"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "description": "Description",
+    "specifications": "Specifications",
+    "reviews": "Reviews",
+    "rating": "Rating",
+    "soldBy": "Sold by",
+    "freeShipping": "Free shipping",
+    "fastDelivery": "Fast delivery",
+    "quantity": "Quantity"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "startShopping": "Start shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax (VAT 15%)",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "continueShopping": "Continue shopping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingAddress": "Shipping Address",
+    "paymentMethod": "Payment Method",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "cash": "Cash on Delivery",
+    "card": "Credit/Debit Card",
+    "wallet": "Digital Wallet"
+  },
+  "account": {
+    "title": "My Account",
+    "profile": "Profile",
+    "addresses": "Addresses",
+    "orderHistory": "Order History",
+    "wishlist": "Wishlist",
+    "noOrders": "You have no past orders"
+  },
+  "footer": {
+    "about": "About Us",
+    "careers": "Careers",
+    "contact": "Contact",
+    "help": "Help Center",
+    "shipping": "Shipping & Delivery",
+    "returns": "Returns",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "follow": "Follow us",
+    "newsletter": "Subscribe to our newsletter",
+    "subscribe": "Subscribe",
+    "copyright": "© 2026 TrendyShop. All rights reserved."
+  }
+}

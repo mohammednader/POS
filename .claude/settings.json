@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"F:\\\\POS\\\\src\\\\Presentation\\\\POS.WebAPI\" | ForEach-Object { $_.FullName })",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"F:\\\\POS\\\\src\\\\Presentation\\\\POS.WebAPI\\\\Controllers\")",
+      "PowerShell(Get-ChildItem src/Core/POS.Application -Recurse -Directory | Where-Object { $_.Name -in @\\(\"Auth\",\"Users\",\"Permissions\",\"Identity\"\\) } | ForEach-Object { $_.FullName.Replace\\(\"$PWD\\\\src\\\\Core\\\\POS.Application\\\\\", \"\"\\) })",
+      "PowerShell(Get-ChildItem src/Core/POS.Application/Modules/Auth -Recurse -File | ForEach-Object { $_.FullName.Replace\\(\"$PWD\\\\src\\\\Core\\\\POS.Application\\\\Modules\\\\Auth\\\\\", \"\"\\) })",
+      "PowerShell(dotnet build POS.sln --nologo -v q 2>&1)",
+      "PowerShell(dotnet build src/Core/POS.Domain/POS.Domain.csproj --nologo -v q 2>&1)",
+      "PowerShell(dotnet build src/Core/POS.Application/POS.Application.csproj --nologo -v q 2>&1)",
+      "PowerShell(dotnet build src/Infrastructure/POS.Persistence/POS.Persistence.csproj --nologo -v q 2>&1)"
+    ]
+  }
+}

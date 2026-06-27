@@ -1,0 +1,56 @@
+<Window x:Class="POS.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="POS System" Height="780" Width="1300"
+        Background="#1E1E2E" WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <Style x:Key="NavBtn" TargetType="Button">
+            <Setter Property="Margin" Value="8,2"/>
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="Background" Value="#313244"/>
+            <Setter Property="Foreground" Value="#CDD6F4"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="6">
+                            <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#45475A"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Background="#181825">
+            <TextBlock Text="POS System" Foreground="#CDD6F4" FontSize="20" FontWeight="Bold"
+                       Margin="16,24,16,24" HorizontalAlignment="Center"/>
+            <Button Content="🛒  Sales" Style="{StaticResource NavBtn}" Click="NavSales_Click"/>
+            <Button Content="📦  Products" Style="{StaticResource NavBtn}" Click="NavProducts_Click"/>
+            <Button Content="📥  Purchases" Style="{StaticResource NavBtn}" Click="NavPurchases_Click"/>
+            <Button Content="🏬  Inventory" Style="{StaticResource NavBtn}" Click="NavInventory_Click"/>
+            <Button Content="📊  Reports" Style="{StaticResource NavBtn}" Click="NavReports_Click"/>
+            <Button Content="💰  Finance" Style="{StaticResource NavBtn}" Click="NavFinance_Click"/>
+            <Button Content="💸  Expenses" Style="{StaticResource NavBtn}" Click="NavExpenses_Click"/>
+            <Button Content="📱  QR Receiving" Style="{StaticResource NavBtn}" Click="NavQR_Click"/>
+            <Button Content="👤  Customers" Style="{StaticResource NavBtn}" Click="NavCustomers_Click"/>
+            <Button Content="🚚  Suppliers" Style="{StaticResource NavBtn}" Click="NavSuppliers_Click"/>
+        </StackPanel>
+
+        <Frame Grid.Column="1" x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>

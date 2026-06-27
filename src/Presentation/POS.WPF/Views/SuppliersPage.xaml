@@ -1,0 +1,58 @@
+<Page x:Class="POS.WPF.Views.SuppliersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Suppliers" Background="#1E1E2E">
+    <Grid Margin="16">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="320"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0" Margin="0,0,16,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="Suppliers" Foreground="#CDD6F4"
+                       FontSize="24" FontWeight="Bold" Margin="0,0,0,16"/>
+            <DataGrid Grid.Row="1" ItemsSource="{Binding Suppliers}" AutoGenerateColumns="False"
+                      Background="#181825" Foreground="#CDD6F4" BorderThickness="0"
+                      RowBackground="#181825" AlternatingRowBackground="#1E1E2E"
+                      HeadersVisibility="Column" CanUserAddRows="False" IsReadOnly="True">
+                <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="#313244"/>
+                        <Setter Property="Foreground" Value="#CDD6F4"/>
+                        <Setter Property="Padding" Value="12,8"/>
+                        <Setter Property="FontWeight" Value="Bold"/>
+                    </Style>
+                </DataGrid.ColumnHeaderStyle>
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                    <DataGridTextColumn Header="Tax #" Binding="{Binding TaxNumber}" Width="160"/>
+                    <DataGridTextColumn Header="Terms (days)" Binding="{Binding PaymentTermsDays}" Width="120"/>
+                    <DataGridTextColumn Header="Outstanding" Binding="{Binding OutstandingBalance, StringFormat='{}{0:N2}'}" Width="140"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Border Grid.Column="1" Background="#181825" CornerRadius="8" Padding="16">
+            <StackPanel>
+                <TextBlock Text="Add Supplier" Foreground="#CDD6F4" FontSize="16" FontWeight="Bold" Margin="0,0,0,12"/>
+                <TextBlock Text="Name" Foreground="#A6ADC8" Margin="0,4"/>
+                <TextBox Text="{Binding NewName, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <TextBlock Text="Tax Number" Foreground="#A6ADC8" Margin="0,8,0,4"/>
+                <TextBox Text="{Binding NewTaxNumber, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <TextBlock Text="Payment Terms (days)" Foreground="#A6ADC8" Margin="0,8,0,4"/>
+                <TextBox Text="{Binding NewPaymentTermsDays, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <Button Content="Add Supplier" Command="{Binding AddSupplierCommand}"
+                        Background="#A6E3A1" Foreground="#1E1E2E" FontWeight="Bold"
+                        Padding="14,10" Margin="0,16,0,4"/>
+                <TextBlock Text="{Binding StatusMessage}" Foreground="#A6E3A1" Margin="0,8,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

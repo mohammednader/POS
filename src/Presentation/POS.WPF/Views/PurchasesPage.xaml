@@ -1,0 +1,46 @@
+<Page x:Class="POS.WPF.Views.PurchasesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Purchases" Background="#1E1E2E">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Purchase Orders" Foreground="#CDD6F4"
+                   FontSize="24" FontWeight="Bold" Margin="0,0,0,16"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,12">
+            <Button Content="+ New PO" Background="#A6E3A1" Foreground="#1E1E2E"
+                    FontWeight="Bold" Padding="14,10" Margin="0,0,8,0"/>
+            <Button Content="Approve Selected" Background="#89B4FA" Foreground="#1E1E2E"
+                    FontWeight="Bold" Padding="14,10" Margin="0,0,8,0"/>
+            <Button Content="Cancel Selected" Background="#F38BA8" Foreground="#1E1E2E"
+                    FontWeight="Bold" Padding="14,10"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="2" ItemsSource="{Binding PurchaseOrders}" AutoGenerateColumns="False"
+                  Background="#181825" Foreground="#CDD6F4" BorderThickness="0"
+                  RowBackground="#181825" AlternatingRowBackground="#1E1E2E"
+                  GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#313244"
+                  HeadersVisibility="Column" CanUserAddRows="False" IsReadOnly="True">
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Background" Value="#313244"/>
+                    <Setter Property="Foreground" Value="#CDD6F4"/>
+                    <Setter Property="Padding" Value="12,8"/>
+                    <Setter Property="FontWeight" Value="Bold"/>
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="PO #" Binding="{Binding PoNumber}" Width="180"/>
+                <DataGridTextColumn Header="Supplier" Binding="{Binding Supplier}" Width="*"/>
+                <DataGridTextColumn Header="Created" Binding="{Binding CreatedAt, StringFormat='{}{0:yyyy-MM-dd}'}" Width="120"/>
+                <DataGridTextColumn Header="Total" Binding="{Binding TotalAmount, StringFormat='{}{0:N2}'}" Width="120"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="140"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

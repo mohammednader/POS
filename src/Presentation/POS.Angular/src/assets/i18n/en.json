@@ -1,0 +1,169 @@
+{
+  "app": {
+    "title": "POS System",
+    "language": "Language",
+    "english": "English",
+    "arabic": "العربية"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "sales": "Sales",
+    "products": "Products",
+    "purchases": "Purchases",
+    "inventory": "Inventory",
+    "invoices": "Invoices",
+    "expenses": "Expenses",
+    "paymentOrders": "Payment Orders",
+    "receiptOrders": "Receipt Orders",
+    "reports": "Reports",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "warehouses": "Warehouses",
+    "qrReceiving": "QR Receiving",
+    "users": "Users",
+    "roles": "Roles",
+    "audit": "Audit Log"
+  },
+  "auth": {
+    "tagline": "Modern point-of-sale, inventory, and finance — all in one place.",
+    "feature": {
+      "sales": "Lightning-fast checkout",
+      "inventory": "Real-time stock tracking",
+      "dashboards": "Live business analytics",
+      "security": "Role-based access control"
+    },
+    "login": {
+      "title": "Sign in",
+      "subtitle": "Welcome back. Please enter your credentials.",
+      "button": "Sign in"
+    },
+    "register": {
+      "title": "Create account",
+      "subtitle": "Sign up to access the POS system.",
+      "button": "Create account"
+    },
+    "username": "Username",
+    "usernameOrEmail": "Username or email",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "noAccount": "No account?",
+    "haveAccount": "Already have an account?",
+    "demoCreds": "Demo credentials"
+  },
+  "common": {
+    "search": "Search",
+    "reload": "Reload",
+    "add": "Add",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "approve": "Approve",
+    "reject": "Reject",
+    "actions": "Actions",
+    "status": "Status",
+    "date": "Date",
+    "total": "Total",
+    "amount": "Amount",
+    "quantity": "Quantity",
+    "price": "Price",
+    "cost": "Cost",
+    "name": "Name",
+    "code": "Code",
+    "phone": "Phone",
+    "email": "Email",
+    "category": "Category",
+    "notes": "Notes",
+    "from": "From",
+    "to": "To",
+    "yes": "Yes",
+    "no": "No",
+    "noData": "No data",
+    "loading": "Loading...",
+    "saved": "Saved",
+    "saveFailed": "Save failed"
+  },
+  "products": {
+    "title": "Products & Catalog",
+    "sku": "SKU",
+    "barcode": "Barcode",
+    "tax": "Tax",
+    "active": "Active",
+    "addProduct": "+ Add Product",
+    "searchPlaceholder": "Search SKU / name / barcode..."
+  },
+  "sales": {
+    "title": "Sales",
+    "newOrder": "New Order",
+    "addToCart": "Add to Cart",
+    "charge": "Charge",
+    "holdOrder": "Hold Order",
+    "currentOrder": "Current Order",
+    "subTotal": "Subtotal",
+    "tax": "Tax",
+    "discount": "Discount"
+  },
+  "purchases": {
+    "title": "Purchase Orders",
+    "newPO": "+ New PO",
+    "supplier": "Supplier",
+    "expected": "Expected"
+  },
+  "inventory": {
+    "title": "Inventory & Stock",
+    "receive": "Receive",
+    "issue": "Issue",
+    "transfer": "Transfer",
+    "adjust": "Adjust",
+    "onHand": "On Hand",
+    "reorderPoint": "Reorder Point",
+    "lowStock": "Low Stock"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "number": "Number",
+    "type": "Type",
+    "issued": "Issued",
+    "reported": "Reported"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "addExpense": "Add Expense",
+    "costCenter": "Cost Center",
+    "paymentMethod": "Payment Method"
+  },
+  "reports": {
+    "title": "Daily Z-Report",
+    "totalSales": "Total Sales",
+    "cash": "Cash",
+    "card": "Card",
+    "variance": "Variance",
+    "topProducts": "Top Products"
+  },
+  "qr": {
+    "title": "QR Receiving",
+    "generate": "Generate QR",
+    "scan": "Scan & Confirm",
+    "senderSignature": "Sender Signature",
+    "expiryMinutes": "Expiry (minutes)",
+    "qrCode": "QR Code",
+    "receivedBy": "Received By",
+    "hasDiscrepancy": "Has Discrepancy",
+    "confirm": "Confirm Scan",
+    "activeSessions": "Active Sessions"
+  },
+  "audit": {
+    "title": "Audit Log",
+    "dataAudit": "Data Audit",
+    "userActions": "User Actions",
+    "entity": "Entity",
+    "action": "Action",
+    "changedBy": "Changed By",
+    "timestamp": "Timestamp",
+    "ipAddress": "IP Address",
+    "viewDetails": "View Details"
+  }
+}

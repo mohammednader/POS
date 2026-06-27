@@ -1,0 +1,100 @@
+{
+  "brand": "ترندي شوب",
+  "search": "ابحث عن أي شيء تريده...",
+  "nav": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "account": "حسابي",
+    "favorites": "المفضلة",
+    "orders": "طلباتي",
+    "cart": "السلة",
+    "logout": "تسجيل الخروج"
+  },
+  "categories": {
+    "all": "كل التصنيفات",
+    "beverages": "مشروبات",
+    "bakery": "مخبوزات",
+    "snacks": "وجبات خفيفة",
+    "dairy": "ألبان",
+    "groceries": "بقالة",
+    "fresh": "أطعمة طازجة",
+    "electronics": "إلكترونيات",
+    "fashion": "أزياء",
+    "home": "المنزل والمعيشة",
+    "sports": "الرياضة والهواء الطلق"
+  },
+  "home": {
+    "freeShipping": "شحن مجاني للطلبات فوق 150",
+    "sameDay": "توصيل في نفس اليوم",
+    "easyReturns": "إرجاع سهل",
+    "secure": "مدفوعات آمنة",
+    "topPicks": "أفضل اختيارات اليوم",
+    "trending": "الأكثر رواجاً",
+    "flashSale": "عروض سريعة",
+    "viewAll": "عرض الكل",
+    "ending": "ينتهي قريباً"
+  },
+  "product": {
+    "addToCart": "أضف إلى السلة",
+    "buyNow": "اشترِ الآن",
+    "outOfStock": "غير متوفر",
+    "inStock": "متوفر",
+    "description": "الوصف",
+    "specifications": "المواصفات",
+    "reviews": "التقييمات",
+    "rating": "التقييم",
+    "soldBy": "البائع",
+    "freeShipping": "شحن مجاني",
+    "fastDelivery": "توصيل سريع",
+    "quantity": "الكمية"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلة التسوق فارغة",
+    "startShopping": "ابدأ التسوق",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن",
+    "tax": "الضريبة (١٥٪)",
+    "total": "الإجمالي",
+    "checkout": "إتمام الشراء",
+    "remove": "إزالة",
+    "continueShopping": "متابعة التسوق"
+  },
+  "checkout": {
+    "title": "إتمام الشراء",
+    "shippingAddress": "عنوان الشحن",
+    "paymentMethod": "طريقة الدفع",
+    "orderSummary": "ملخص الطلب",
+    "placeOrder": "تأكيد الطلب",
+    "fullName": "الاسم الكامل",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "city": "المدينة",
+    "country": "الدولة",
+    "cash": "الدفع عند الاستلام",
+    "card": "بطاقة ائتمان/خصم",
+    "wallet": "محفظة إلكترونية"
+  },
+  "account": {
+    "title": "حسابي",
+    "profile": "الملف الشخصي",
+    "addresses": "العناوين",
+    "orderHistory": "سجل الطلبات",
+    "wishlist": "قائمة الأمنيات",
+    "noOrders": "لا توجد طلبات سابقة"
+  },
+  "footer": {
+    "about": "من نحن",
+    "careers": "وظائف",
+    "contact": "اتصل بنا",
+    "help": "مركز المساعدة",
+    "shipping": "الشحن والتوصيل",
+    "returns": "الإرجاع",
+    "terms": "الشروط",
+    "privacy": "الخصوصية",
+    "follow": "تابعنا",
+    "newsletter": "اشترك في نشرتنا البريدية",
+    "subscribe": "اشترك",
+    "copyright": "© 2026 ترندي شوب. جميع الحقوق محفوظة."
+  }
+}

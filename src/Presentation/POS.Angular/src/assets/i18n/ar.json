@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "نظام نقاط البيع",
+    "language": "اللغة",
+    "english": "English",
+    "arabic": "العربية"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "sales": "المبيعات",
+    "products": "المنتجات",
+    "purchases": "المشتريات",
+    "inventory": "المخزون",
+    "invoices": "الفواتير",
+    "expenses": "المصروفات",
+    "paymentOrders": "أوامر الدفع",
+    "receiptOrders": "أوامر الاستلام",
+    "reports": "التقارير",
+    "customers": "العملاء",
+    "suppliers": "الموردون",
+    "warehouses": "المخازن",
+    "qrReceiving": "استلام عبر QR",
+    "users": "المستخدمون",
+    "roles": "الأدوار",
+    "audit": "سجل المراجعة"
+  },
+  "auth": {
+    "tagline": "نقاط بيع حديثة وإدارة مخزون ومالية في مكان واحد.",
+    "feature": {
+      "sales": "دفع سريع جداً",
+      "inventory": "تتبع المخزون لحظياً",
+      "dashboards": "تحليلات أعمال مباشرة",
+      "security": "تحكم وصول حسب الأدوار"
+    },
+    "login": { "title": "تسجيل الدخول", "subtitle": "أهلاً بعودتك. أدخل بياناتك.", "button": "دخول" },
+    "register": { "title": "إنشاء حساب", "subtitle": "سجّل للوصول إلى النظام.", "button": "إنشاء حساب" },
+    "username": "اسم المستخدم",
+    "usernameOrEmail": "اسم المستخدم أو البريد",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "fullName": "الاسم الكامل",
+    "phone": "الهاتف",
+    "noAccount": "لا تملك حساباً؟",
+    "haveAccount": "لديك حساب بالفعل؟",
+    "demoCreds": "بيانات تجريبية"
+  },
+  "common": {
+    "search": "بحث",
+    "reload": "تحديث",
+    "add": "إضافة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "submit": "إرسال",
+    "approve": "اعتماد",
+    "reject": "رفض",
+    "actions": "إجراءات",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "total": "الإجمالي",
+    "amount": "المبلغ",
+    "quantity": "الكمية",
+    "price": "السعر",
+    "cost": "التكلفة",
+    "name": "الاسم",
+    "code": "الكود",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "category": "الفئة",
+    "notes": "ملاحظات",
+    "from": "من",
+    "to": "إلى",
+    "yes": "نعم",
+    "no": "لا",
+    "noData": "لا توجد بيانات",
+    "loading": "جارٍ التحميل...",
+    "saved": "تم الحفظ",
+    "saveFailed": "فشل الحفظ"
+  },
+  "products": {
+    "title": "المنتجات والكتالوج",
+    "sku": "رمز الصنف",
+    "barcode": "الباركود",
+    "tax": "الضريبة",
+    "active": "نشط",
+    "addProduct": "+ إضافة منتج",
+    "searchPlaceholder": "بحث برمز الصنف / الاسم / الباركود..."
+  },
+  "sales": {
+    "title": "المبيعات",
+    "newOrder": "طلب جديد",
+    "addToCart": "إضافة للسلة",
+    "charge": "تحصيل",
+    "holdOrder": "تعليق الطلب",
+    "currentOrder": "الطلب الحالي",
+    "subTotal": "المجموع الفرعي",
+    "tax": "الضريبة",
+    "discount": "خصم"
+  },
+  "purchases": {
+    "title": "أوامر الشراء",
+    "newPO": "+ أمر شراء جديد",
+    "supplier": "المورد",
+    "expected": "متوقع"
+  },
+  "inventory": {
+    "title": "المخزون والأرصدة",
+    "receive": "استلام",
+    "issue": "صرف",
+    "transfer": "تحويل",
+    "adjust": "تسوية",
+    "onHand": "الرصيد",
+    "reorderPoint": "نقطة إعادة الطلب",
+    "lowStock": "مخزون منخفض"
+  },
+  "invoices": {
+    "title": "الفواتير",
+    "number": "رقم الفاتورة",
+    "type": "النوع",
+    "issued": "تاريخ الإصدار",
+    "reported": "مُبلغ عنها"
+  },
+  "expenses": {
+    "title": "المصروفات",
+    "addExpense": "إضافة مصروف",
+    "costCenter": "مركز التكلفة",
+    "paymentMethod": "طريقة الدفع"
+  },
+  "reports": {
+    "title": "التقرير اليومي",
+    "totalSales": "إجمالي المبيعات",
+    "cash": "نقدي",
+    "card": "بطاقة",
+    "variance": "الفرق",
+    "topProducts": "الأصناف الأكثر مبيعاً"
+  },
+  "qr": {
+    "title": "الاستلام عبر QR",
+    "generate": "إنشاء رمز QR",
+    "scan": "مسح وتأكيد",
+    "senderSignature": "توقيع المرسل",
+    "expiryMinutes": "مدة الانتهاء (دقائق)",
+    "qrCode": "رمز QR",
+    "receivedBy": "استلمه",
+    "hasDiscrepancy": "يوجد تباين",
+    "confirm": "تأكيد المسح",
+    "activeSessions": "الجلسات النشطة"
+  },
+  "audit": {
+    "title": "سجل المراجعة",
+    "dataAudit": "مراجعة البيانات",
+    "userActions": "إجراءات المستخدم",
+    "entity": "الكيان",
+    "action": "الإجراء",
+    "changedBy": "بواسطة",
+    "timestamp": "التوقيت",
+    "ipAddress": "عنوان IP",
+    "viewDetails": "عرض التفاصيل"
+  }
+}

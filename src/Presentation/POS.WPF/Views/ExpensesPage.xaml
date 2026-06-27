@@ -1,0 +1,63 @@
+<Page x:Class="POS.WPF.Views.ExpensesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Expenses" Background="#1E1E2E">
+    <Grid Margin="16">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="340"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0" Margin="0,0,16,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="Expenses" Foreground="#CDD6F4"
+                       FontSize="24" FontWeight="Bold" Margin="0,0,0,16"/>
+            <DataGrid Grid.Row="1" ItemsSource="{Binding Expenses}" AutoGenerateColumns="False"
+                      Background="#181825" Foreground="#CDD6F4" BorderThickness="0"
+                      RowBackground="#181825" AlternatingRowBackground="#1E1E2E"
+                      HeadersVisibility="Column" CanUserAddRows="False" IsReadOnly="True">
+                <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="#313244"/>
+                        <Setter Property="Foreground" Value="#CDD6F4"/>
+                        <Setter Property="Padding" Value="12,8"/>
+                        <Setter Property="FontWeight" Value="Bold"/>
+                    </Style>
+                </DataGrid.ColumnHeaderStyle>
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Date" Binding="{Binding ExpenseDate, StringFormat='{}{0:yyyy-MM-dd}'}" Width="120"/>
+                    <DataGridTextColumn Header="Category" Binding="{Binding Category}" Width="160"/>
+                    <DataGridTextColumn Header="Cost Center" Binding="{Binding CostCenter}" Width="140"/>
+                    <DataGridTextColumn Header="Amount" Binding="{Binding Amount, StringFormat='{}{0:N2}'}" Width="120"/>
+                    <DataGridTextColumn Header="Notes" Binding="{Binding Notes}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Border Grid.Column="1" Background="#181825" CornerRadius="8" Padding="16">
+            <StackPanel>
+                <TextBlock Text="Add Expense" Foreground="#CDD6F4" FontSize="16" FontWeight="Bold" Margin="0,0,0,12"/>
+                <TextBlock Text="Category" Foreground="#A6ADC8" Margin="0,4"/>
+                <TextBox Text="{Binding NewCategory, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <TextBlock Text="Cost Center" Foreground="#A6ADC8" Margin="0,8,0,4"/>
+                <TextBox Text="{Binding NewCostCenter, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <TextBlock Text="Amount" Foreground="#A6ADC8" Margin="0,8,0,4"/>
+                <TextBox Text="{Binding NewAmount, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"/>
+                <TextBlock Text="Notes" Foreground="#A6ADC8" Margin="0,8,0,4"/>
+                <TextBox Text="{Binding NewNotes, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#313244" Foreground="#CDD6F4" BorderThickness="0" Padding="8"
+                         AcceptsReturn="True" Height="60"/>
+                <Button Content="Add Expense" Command="{Binding AddExpenseCommand}"
+                        Background="#A6E3A1" Foreground="#1E1E2E" FontWeight="Bold"
+                        Padding="14,10" Margin="0,16,0,4"/>
+                <TextBlock Text="{Binding StatusMessage}" Foreground="#A6E3A1" Margin="0,8,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
